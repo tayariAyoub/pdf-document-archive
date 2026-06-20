@@ -1,0 +1,18 @@
+[
+  {
+    "document_id": "DOC-001",
+    "filename": "supplier-contract.pdf",
+    "category": "Contracts",
+    "pages": 12,
+    "year": 2026,
+    "confidential": 1
+  },
+  {
+    "document_id": "DOC-002",
+    "filename": "may-invoices.pdf",
+    "category": "Invoices",
+    "pages": 28,
+    "year": 2026,
+    "confidential": 0
+  }
+]
